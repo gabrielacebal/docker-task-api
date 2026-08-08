@@ -1,0 +1,17 @@
+{
+  "name": "docker-task-api",
+  "version": "1.0.0",
+  "description": "Dockerized REST API with Node.js, Express and PostgreSQL",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^5.2.1",
+    "pg": "^8.22.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
